@@ -6,7 +6,7 @@
 
 Informatics Engineering @ Universitas Negeri Semarang
 
-Call me **Khoirul** · Pronouns: Be/Cak
+Call me **Khoirul** · Pronouns: He/Him
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khoirul-ihsan-387115288/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ihsan.dng) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/)
 
