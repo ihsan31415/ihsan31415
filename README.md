@@ -14,25 +14,8 @@ Call me **Khoirul** · Pronouns: He/Him
 
 ---
 
-## 🔭 What I Work On
 
-I build ML systems that run under real constraints: small models, noisy data, tiny devices.
-
-- 🧠 **LLMs & NLP**: efficient domain adaptation, LoRA fine-tuning, reasoning in small models
-- 👁️ **Computer Vision**: YOLO-based industrial inspection, annotation QC, deployable detection pipelines
-- 🛰️ **ML for Science**: exoplanet detection from NASA Kepler, K2 and TESS data
-- 📡 **Edge AI & IoT**: Raspberry Pi, Jetson Nano, ESP32, real-time data streams
-
-## 🏆 Highlights
-
-- 🚀 **NASA Space Apps 2025**: Global Nominee and Best Mission & Concept (Jakarta), built with BRIN researchers
-- 🎤 **Speaker at PyCon APAC 2025** (Manila): real-time airplane tracking and automated capture with IoT
-- 🎤 **Speaker at PyCon JP 2026** (Hiroshima): *On the Movements of the Exoplanet*
-- 🎓 **MBZUAI UGRIP 2026**: selected for the Undergraduate Research Internship Program (UAE)
-- 💼 **AI Engineer at Rubythalib.ai** (Dec 2025 – May 2026): CV research and benchmarking
-- 📄 **Published** in Jurnal Mediasi on AI chatbots in OS teaching (cited by 26)
-
-## 🧪 Selected Projects
+## Selected Projects
 
 | Project | What it does | Stack |
 |---|---|---|
